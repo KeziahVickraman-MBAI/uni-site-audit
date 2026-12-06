@@ -66,11 +66,11 @@ the raw files for that date.
 ## Latest scoreboard
 
 <!-- scoreboard:start -->
-Audit of 2026-11-30 ([comparison](reports/2026-11-30/comparison.md))
+Audit of 2026-12-07 ([comparison](reports/2026-12-07/comparison.md))
 
 | Site | Heuristics judged | Total severity (lower is better) | Highest single severity | Report |
 |---|---|---|---|---|
-| NUS | 0 of 10 | not judged | not judged | [nus.md](reports/2026-11-30/nus.md) |
-| NTU | 8 of 10 | 8 | 2 (Consistency and standards) | [ntu.md](reports/2026-11-30/ntu.md) |
-| SMU | 0 of 10 | not judged | not judged | [smu.md](reports/2026-11-30/smu.md) |
+| NUS | 0 of 10 | not judged | not judged | [nus.md](reports/2026-12-07/nus.md) |
+| NTU | 8 of 10 | 8 | 2 (Consistency and standards) | [ntu.md](reports/2026-12-07/ntu.md) |
+| SMU | 0 of 10 | not judged | not judged | [smu.md](reports/2026-12-07/smu.md) |
 <!-- scoreboard:end -->
